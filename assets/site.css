@@ -122,7 +122,7 @@ h3 { font-size: 24px; font-weight: 600; line-height: 1.2; letter-spacing: -.7px;
 .profile-symbol { color: #729abb; font-family: Georgia, serif; font-size: 32px; line-height: 1; font-weight: 400; }
 .about-profile h3 { font-size: 29px; letter-spacing: -1.05px; line-height: 1.2; margin-top: 36px; margin-bottom: 21px; }
 .about-profile > p { font-size: 15px; line-height: 1.8; color: #676770; margin-bottom: 15px; }
-.work-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.work-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .work-card { background: var(--paper); border-radius: var(--radius); padding: 31px; display: flex; flex-direction: column; min-height: 358px; }
 .work-card-featured { background: #edf5fd; }
 .card-top { display: flex; align-items: center; justify-content: space-between; gap: 15px; margin-bottom: 45px; }
