@@ -124,7 +124,6 @@ h3 { font-size: 24px; font-weight: 600; line-height: 1.2; letter-spacing: -.7px;
 .about-profile > p { font-size: 15px; line-height: 1.8; color: #676770; margin-bottom: 15px; }
 .work-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .work-card { background: var(--paper); border-radius: var(--radius); padding: 31px; display: flex; flex-direction: column; min-height: 358px; }
-.work-card-featured { background: #edf5fd; }
 .card-top { display: flex; align-items: center; justify-content: space-between; gap: 15px; margin-bottom: 45px; }
 .work-icon { display: grid; place-items: center; width: 43px; height: 43px; border-radius: 13px; background: var(--blue); color: #fff; font-size: 26px; font-weight: 600; }
 .work-icon.icon-outline { background: #fff; border: 1px solid #e6e6ea; color: #566d82; }
@@ -464,7 +463,6 @@ html[data-theme="dark"] .theme-toggle .theme-moon { display: none; }
   html[data-theme="dark"] .muted-heading { color: #a3b0c1; }
   html[data-theme="dark"] .about-profile { background: #202630; border-color: var(--line); }
   html[data-theme="dark"] :is(.about-profile > p, .about-profile .small-index, .work-card-copy > p:last-child, .work-card-copy .role, .status-label, .work-note, .closing-content > p:not(.eyebrow)) { color: var(--muted); }
-  html[data-theme="dark"] .work-card-featured { background: #1b2c3d; }
   html[data-theme="dark"] .work-icon { background: #126bbd; }
   html[data-theme="dark"] .work-icon.icon-outline { background: #273240; border-color: var(--line); color: #bddbfa; }
   html[data-theme="dark"] :is(.status-label, .timeline-item) { border-color: var(--line); }

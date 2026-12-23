@@ -262,3 +262,7 @@ html[data-theme="dark"] body.library { --bg: #101216; --page: #101216; --paper: 
 .portfolio .work-card .card-top { gap: 16px; flex-wrap: wrap; }
 .portfolio .institution-logo { display: flex; align-items: center; justify-content: center; width: 156px; height: 96px; padding: 10px; flex: 0 0 auto; background: #fff; border: 1px solid #e6e6ea; border-radius: 14px; }
 .portfolio .institution-logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+
+/* All experience cards share the same background in either theme. */
+.portfolio #atuacao .work-card { background: var(--paper); }
+.portfolio .institution-logo-system { background: #173a72; border-color: #173a72; }
