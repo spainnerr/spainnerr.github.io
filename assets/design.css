@@ -265,4 +265,3 @@ html[data-theme="dark"] body.library { --bg: #101216; --page: #101216; --paper: 
 
 /* All experience cards share the same background in either theme. */
 .portfolio #atuacao .work-card { background: var(--paper); }
-.portfolio .institution-logo-system { background: #173a72; border-color: #173a72; }
